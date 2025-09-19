@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: three-little-pigs
+  title: three-little-pigs
+  annotations:
+    github.com/project-slug: rhdh-beginners-guide/three-little-pigs
+    backstage.io/kubernetes-id: three-little-pigs
+    argocd/app-name: three-little-pigs-rhdh
+  tags:
+    - quarkus
+    - java
+    - maven
+spec:
+  type: service
+  owner: superusers
+  lifecycle: experimental
